@@ -1,0 +1,10 @@
+TODO
+
+# Possible code improvements
+Could be improved by moving away from using count as this does not allow for the instances in each env to differ in any way but this is not currently a requirement.
+Possibly could be further improved by moving the instances and security group configs out into modules, I chose to leave this as I feel this is too complex for now, but if this project were to grow it might be good to consider this.
+
+# Infrastructure design/changes/recommendations
+Can the security group rules be tightened to limit ips or move away from ips? Not enough info here to confirm that
+Also VPC could be seperated per env, this would increase cost but would offer better decoupling of the prod and dev envs
+Auto scaling could be added to respond in an automated fashion to changes in app usage as its currently fixed at 3 instances per env
